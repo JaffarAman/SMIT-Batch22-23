@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- <input type="text" placeholder="Enter your name!"  id="userName" >
+    <button onclick="getValue()" >GET VALUE</button>
+    <button onclick="setValue()" >Set Value</button> -->
+    <h1>Calculator App</h1>
+
+    <div class="container">
+      <input type="text" disabled placeholder="Enter values..." id="input" />
+
+      <div class="btnContainer">
+        <table>
+          <tr>
+            <td onclick="setInputValue('+')">+</td>
+            <td onclick="setInputValue('-')">-</td>
+            <td onclick="setInputValue('*')">x</td>
+            <td onclick="setInputValue('/')">/</td>
+          </tr>
+          <tr>
+            <td onclick="setInputValue(7)">7</td>
+            <td onclick="setInputValue(8)">8</td>
+            <td onclick="setInputValue(9)">9</td>
+            <td rowspan="3" onclick="calcAns()" >=</td>
+          </tr>
+          <tr>
+            <td onclick="setInputValue(4)">4</td>
+            <td onclick="setInputValue(5)">5</td>
+            <td onclick="setInputValue(6)">6</td>
+          </tr>
+
+          <tr>
+            <td onclick="setInputValue(1)" >1</td>
+            <td onclick="setInputValue(2)" >2</td>
+            <td onclick="setInputValue(3)" >3</td>
+          </tr>
+          <tr>
+            <td onclick="setInputValue(0)" >0</td>
+            <td onclick="setInputValue('.')" >.</td>
+            <td>AC</td>
+            <td>C</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>

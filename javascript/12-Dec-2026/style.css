@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.heading {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.cotainer {
+    width: 50%;
+    margin: 0 auto;
+    border: 1px solid black;
+    padding: 16px;
+}
+
+
+
+
+.header {
+    border-bottom: 1px solid black;
+    padding: 16px;
+}
+
+.body {
+    border-bottom: 1px solid black;
+    padding: 16px;
+
+
+}
+
+.body li {
+    list-style: none;
+    border: 1px solid black;
+    padding: 8px;
+    margin: 10px 0;
+    cursor: pointer;
+
+}
+
+
+.footer {
+    border-bottom: 1px solid black;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+
+li{
+    /* pointer-events: none; */
+}
+
+#reportCard{
+    display: none;
+}

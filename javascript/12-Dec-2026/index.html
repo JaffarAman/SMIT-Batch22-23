@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="startQuiz()">
+    <!-- <table border="1">
+      <thead>
+        <tr>
+          <th>First Name</th>
+          <th>Last Name</th>
+          <th>Age</th>
+          <th>Email</th>
+        </tr>
+      </thead>
+
+      <tbody id="tbody" >
+    
+      </tbody>
+    </table> -->
+
+    <h1 class="heading">QUIZ APP</h1>
+
+    <div class="cotainer" id="quizContainer" >
+      <div class="header">
+        <h1>QUIZ</h1>
+      </div>
+      <div class="body">
+        <h1 id="questionElement">QUESTION</h1>
+        <ul id="otpionElement" >
+          <!-- <li>OPTION 1</li>
+          <li>OPTION 2</li>
+          <li>OPTION 3</li>
+          <li>OPTION 4</li> -->
+        </ul>
+      </div>
+      <div class="footer">
+        <p id="counter" >1 / 10</p>
+        <button disabled id="nextBtn" onclick="nextQues()" >NEXT</button>
+      </div>
+    </div>
+
+
+
+     <div class="cotainer" id="reportCard" >
+      <div class="header">
+        <h1>QUIZ REPORT</h1>
+      </div>
+      <div class="body">
+        <ul id="reportListParent"  >
+          <!-- <li>TOTAL QUESTION</li>
+          <li>CORRECT ANS</li>
+          <li>WRONG ANS</li>
+          <li>PERCENTAGE:</li> -->
+        </ul>
+      </div>
+      
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>

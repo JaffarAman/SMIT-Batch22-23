@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.heading {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.inputContainer {
+    width: 50%;
+    margin: 0 auto;
+    border: 1px solid black;
+    padding: 32px;
+    border-radius: 16px;
+}
+
+
+.inputContainer input {
+    width: 100%;
+    font-size: 24px;
+    padding: 16px;
+    border: none;
+    border-radius: 16px;
+    border: 1px solid black;
+
+}
+
+.inputContainer button {
+    padding: 16px;
+    border: none;
+    border-radius: 16px;
+    background-color: lightgreen;
+    margin: 20px 0;
+}
+
+
+
+.card {
+    border: 1px solid black;
+    width: 50%;
+    margin: 0 auto;
+    padding: 16px;
+    border-radius:16px ;
+}
+
+.card button {
+    padding: 16px;
+    border: none;
+    border-radius: 16px;
+    background-color: lightgreen;
+    margin: 20px 0;
+}
